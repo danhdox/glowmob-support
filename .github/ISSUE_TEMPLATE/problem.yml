@@ -1,0 +1,29 @@
+name: Report a problem
+description: Something in Glowmob isn't working the way it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: e.g. iPhone 15, iOS 26.2
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Glowmob version
+      description: Shown at the bottom of Settings.
+      placeholder: e.g. 1.0.0 (1)
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Please leave out personal details; issues are public.

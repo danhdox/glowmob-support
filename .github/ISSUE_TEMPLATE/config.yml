@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Purchase refunds (Apple)
+    url: https://reportaproblem.apple.com
+    about: Apple handles all payments and refunds.
+  - name: Help, privacy and terms
+    url: https://glowmob.pages.dev/support/
+    about: Common answers and the privacy policy.

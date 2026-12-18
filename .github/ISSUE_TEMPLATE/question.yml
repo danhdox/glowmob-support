@@ -1,0 +1,10 @@
+name: Question or feedback
+description: Ask something about Glowmob or share an idea.
+labels: [question]
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: Your question or idea
+    validations:
+      required: true
